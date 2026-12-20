@@ -15,3 +15,6 @@ package = false
 # Cooldown: only resolve releases older than 14 days (a malicious release is
 # usually found within days).
 exclude-newer = "14 days"
+# Pelican 4.12.0 caps pygments below 2.20.0; 2.20.0 fixes CVE-2026-4539.
+# Remove when a Pelican release allows it.
+override-dependencies = ["pygments==2.21.0"]
