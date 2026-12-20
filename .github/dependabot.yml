@@ -5,14 +5,13 @@
 version: 2
 updates:
   # Site build dependencies ([project] dependencies; reviewed by hand).
-  # 14 days, not 7: pyproject.toml has exclude-newer = "14 days", so uv
-  # refuses anything newer.
+  # 7 days, the same as exclude-newer in pyproject.toml.
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
       interval: "daily"
     cooldown:
-      default-days: 14
+      default-days: 7
     groups:
       package-deps:
         dependency-type: "production"

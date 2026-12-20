@@ -17,7 +17,7 @@ site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
 ## Build
 
 Dependencies are pinned in `uv.lock`. uv only resolves releases older than
-14 days (`exclude-newer` in `pyproject.toml`).
+7 days (`exclude-newer` in `pyproject.toml`).
 
 ```bash
 uv sync --frozen
