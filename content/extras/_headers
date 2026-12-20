@@ -1,0 +1,27 @@
+# Cloudflare Pages response headers (was the reuteras.com server block in
+# ansible-conf roles/nginx). Copied to the site root by pelicanconf.py.
+# The site loads nothing from other origins and has no inline scripts or
+# styles. Pagefind (search) needs 'wasm-unsafe-eval' for its WebAssembly and
+# starts a same-origin worker (worker-src falls back to script-src).
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; frame-ancestors 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data:; connect-src 'self'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: same-origin
+  Permissions-Policy: geolocation=(), microphone=()
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-site
+
+# Theme files and images: 8 days (HTML is revalidated, the Pages default).
+/theme/*
+  Cache-Control: public, max-age=691200
+/images/*
+  Cache-Control: public, max-age=691200
+
+/.well-known/webfinger
+  Content-Type: application/jrd+json
+/.well-known/dnt
+  Content-Type: text/plain; charset=utf-8

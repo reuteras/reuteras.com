@@ -1,0 +1,55 @@
+# reuteras.com
+
+Source of [reuteras.com](https://reuteras.com): a [Pelican](https://getpelican.com)
+site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
+(MIT, see `theme/LICENSE`) kept in `theme/`, and
+[Pagefind](https://pagefind.app) for site search. Hosted on Cloudflare Pages.
+
+## Layout
+
+- `content/`: articles, pages, images and `extras/` (copied to fixed paths by
+  `EXTRA_PATH_METADATA` in `pelicanconf.py`, among them `.well-known/*` and
+  Cloudflare's `_headers` and `_redirects`)
+- `theme/`: templates and static files of the theme
+- `pelicanconf.py`: all settings; `publishconf.py`: production overrides
+  (feeds, absolute URLs, optional linkbacks)
+
+## Build
+
+Dependencies are pinned in `uv.lock`. uv only resolves releases older than
+14 days (`exclude-newer` in `pyproject.toml`).
+
+```bash
+uv sync --frozen
+make html        # development build in blog/
+make serve       # http://localhost:8000
+make publish     # production build plus the search index (blog/pagefind/)
+```
+
+Search only works after `make publish`: the index is built by Pagefind from
+the generated HTML, only from articles and visible pages (`data-pagefind-body`).
+
+## Cloudflare Pages
+
+- Build command: `pip install uv==0.13.13 && uv sync --frozen && make publish`
+- Build output directory: `blog`
+- Environment variable: `PYTHON_VERSION=3.13`
+- `www.reuteras.com` and `web.reuteras.com`: Cloudflare redirect rule to
+  `https://reuteras.com` (a `_redirects` file cannot match a host)
+
+## Linkbacks
+
+The linkbacks plugin sends pingbacks and webmentions to the sites an article
+links to, and records what it has sent in `cache/` (not in git). It is
+therefore not part of the Cloudflare build. After publishing a new article,
+run it locally:
+
+```bash
+make linkbacks
+```
+
+## Checks
+
+```bash
+pre-commit run --all-files
+```

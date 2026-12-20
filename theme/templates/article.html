@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block meta %}
+  <meta name="author" content="{{ article.author.name }}">
+  <meta name="description" content="{{ article.summary|striptags|escape }}">
+  <meta name="keywords" content="{{ article.tags|join(', ')|escape }}">
+
+  {% include "partial/og_article.html" %}
+  {% endblock %}
+
+  {% block title %} &ndash; {{ article.title|striptags|escape }}{% endblock %}
+
+  {% block content %}
+  <article class="h-entry" data-pagefind-body>
+    <header>
+      <a class="u-url" href="{{ SITEURL }}/{{ article.url }}"><h1 class="p-name" id="{{ article.slug }}">{{ article.title }}</h1></a>
+      <p>
+        <time class="dt-published" datetime="{{ article.date|strftime('%Y-%m-%d %H:%M:%S%z') }}">
+        {{ _('Posted on %(when)s in %(category)s',
+           when=article.locale_date,
+           category='<a class="p-category" href="%s/%s">%s</a>'|format(SITEURL, article.category.url, article.category)|safe) }}
+        </time> by <a rel="author" class="p-author h-card" href="/{{ article.author.url }}">{{ article.author.name }}.</a>
+        {% if SITELOGO %}
+        <img id="author-photo" class="u-photo" src="{{ SITELOGO }}" alt="{{ COPYRIGHT_NAME }}"/>
+        {% endif %}
+        {% if PLUGINS and 'post_stats' in PLUGINS %}
+        &#8226; {{ _('%(minutes)s min read', minutes=article.stats['read_mins']) }}
+        {% endif %}
+        Last updated {{ article.locale_modified }}
+      </p>
+    </header>
+
+    <div class="e-content">
+      {{ article.content }}
+    </div>
+    <div class="tag-cloud">
+      <p>
+      {% if article.tags %}
+        {% for tag in article.tags %}
+        <a href="{{ SITEURL }}/{{ tag.url }}">{{ tag }}</a>
+        {% endfor %}
+      {% endif %}
+      </p>
+    </div>
+    {% include "partial/neighbors.html" %}
+    {% if article.related_posts %}
+    <div class="related-posts">
+      <h4>{{ _('You might enjoy') }}</h4>
+      <ul class="related-posts">
+      {% for related_post in article.related_posts %}
+        <li><a href="{{ SITEURL }}/{{ related_post.url }}">{{ related_post.title }}</a></li>
+      {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+    {% if article.series %}
+    <div class="related-posts">
+    {% set text = SERIES_TEXT|default('Part %(index)s of the %(name)s series') %}
+      <h4>{{ text|format(index=article.series.index, name=article.series.name) }}</h4>
+      {% if article.series.all_previous %}
+        <h5>Previous articles</h5>
+        <ul>
+        {% for article in article.series.all_previous %}
+          <li><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+      {% if article.series.all_next %}
+        <h5>Next articles</h5>
+        <ul>
+        {% for article in article.series.all_next %}
+          <li><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+    {% endif %}
+    {% include "partial/webmention.html" %}
+  </article>
+<script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/script/javascript.js"></script>
+{% endblock %}

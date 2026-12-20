@@ -1,0 +1,18 @@
+/* humanstxt.org */
+
+/* TEAM */
+  Creator: Peter Reuterås
+  Site: reuteras.com
+  Mastodon: @peter_reuteras@infosec.exchange
+  From: Täby, Sweden
+  Powered By: Coffee
+
+/* THANKS */
+  Open Source people everywhere!
+
+/* SITE */
+  IDE: Vim
+  Hosting: Digital ocean + Pelican
+
+/* Approach */
+IndieWeb and no ads and hopefully interesting content

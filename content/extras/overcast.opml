@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opml version="1.0">
+  <head>
+    <title>Overcast Podcast Subscriptions</title>
+  </head>
+  <body>
+    <outline text="feeds">
+      <outline type="rss" text="Säkerhetspodcasten" xmlUrl="https://sakerhetspodcasten.libsyn.com/rss" applePodcastsID="576469997"/>
+      <outline type="rss" text="Talk Python To Me" xmlUrl="https://talkpython.fm/episodes/rss" applePodcastsID="979020229"/>
+      <outline type="rss" text="Digital Forensic Survival Podcast" xmlUrl="https://digitalforensicsurvivalpodcast.libsyn.com/rss" applePodcastsID="1085119221"/>
+      <outline type="rss" text="Python Bytes" xmlUrl="https://pythonbytes.fm/episodes/rss" applePodcastsID="1173690032"/>
+      <outline type="rss" text="Säkerhetssnack" xmlUrl="https://fsecure.libsyn.com/rss" applePodcastsID="1212104584"/>
+      <outline type="rss" text="Risky Business" xmlUrl="https://risky.biz/feeds/risky-business/" applePodcastsID="216478078"/>
+      <outline type="rss" text="Defensive Security Podcast - Malware, Hacking, Cyber Security &amp; Infosec" xmlUrl="https://defensivesecurity.org/feed/podcast/" applePodcastsID="585914973"/>
+      <outline type="rss" text="Bad Voltage" xmlUrl="https://badvoltage.org/feed/mp3/" applePodcastsID="732017066"/>
+      <outline type="rss" text="Bli säker-podden" xmlUrl="https://podcast.nikkasystems.com/@blisaker/feed.xml" applePodcastsID="1450559249"/>
+      <outline type="rss" text="Cyberförsvarspodden" xmlUrl="https://feed.podbean.com/cyberforsvarspodden/feed.xml" applePodcastsID="1459905310"/>
+      <outline type="rss" text="Security Conversations" xmlUrl="https://feeds.fireside.fm/securityconversations/rss" applePodcastsID="1414525622"/>
+      <outline type="rss" text="Svenska säkerhetspodden" xmlUrl="https://feeds.acast.com/public/shows/5ec39e0c6a705142a9a57b38" applePodcastsID="1516227211"/>
+      <outline type="rss" text="FIRST Impressions Podcast" xmlUrl="https://www.first.org/newsroom/news/first-impressions.xml" applePodcastsID="1556127848"/>
+      <outline type="rss" text="The Defender's Advantage Podcast" xmlUrl="https://feeds.buzzsprout.com/1762840.rss" applePodcastsID="1073779629"/>
+      <outline type="rss" text="ESET Research podcast" xmlUrl="https://feed.podbean.com/esetresearch/feed.xml" applePodcastsID="1596306608"/>
+      <outline type="rss" text="SANS Internet Stormcenter Daily Cyber Security Podcast (Stormcast)" xmlUrl="https://www.dshield.org/dailypodcast.xml" applePodcastsID="304863991"/>
+      <outline type="rss" text="Risky Bulletin" xmlUrl="https://risky.biz/feeds/risky-business-news/" applePodcastsID="1621305970"/>
+      <outline type="rss" text="SharkBytes Podcast" xmlUrl="https://anchor.fm/s/d4b7d750/podcast/rss" applePodcastsID="1646880604"/>
+      <outline type="rss" text="Down the Security Rabbithole Podcast (DtSR)" xmlUrl="https://feeds.buzzsprout.com/2153215.rss" applePodcastsID="466659176"/>
+      <outline type="rss" text="No Such Podcast" xmlUrl="https://feeds.libsyn.com/542957/rss" applePodcastsID="1763301518"/>
+      <outline type="rss" text="Getting Defensive Podcast" xmlUrl="https://gettingdefensive.com/feed/podcast/" applePodcastsID="1779757907"/>
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,26 @@
+/* Pagefind Component UI. The trigger sits in the dark sidebar (aside) in
+   both themes; the modal follows the browser's colour scheme. */
+aside .search {
+  padding: 0 20px 20px;
+}
+
+aside pagefind-modal-trigger {
+  --pf-text: #eee;
+  --pf-text-secondary: #ccc;
+  --pf-text-muted: #aaa;
+  --pf-background: #222;
+  --pf-border: #555;
+  --pf-hover: #2a2a2a;
+}
+
+@media (prefers-color-scheme: dark) {
+  pagefind-modal {
+    --pf-text: #eee;
+    --pf-text-secondary: #ccc;
+    --pf-text-muted: #aaa;
+    --pf-background: #333;
+    --pf-border: #555;
+    --pf-hover: #222;
+    --pf-mark: #665c00;
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "reuteras-com"
+version = "0"
+description = "reuteras.com: Pelican site with an inlined Flex theme"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "markdown==3.11.4",
+    "pagefind[bin]==1.6.0",
+    "pelican==4.12.0",
+    "pelican-plugin-linkbacks==1.0.6",
+]
+
+[tool.uv]
+package = false
+# Cooldown: only resolve releases older than 14 days (a malicious release is
+# usually found within days).
+exclude-newer = "14 days"
