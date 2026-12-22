@@ -6,7 +6,7 @@
     "directory": "./blog",
     "not_found_handling": "404-page"
   },
-  // Set to false when reuteras.com is served from Cloudflare.
-  "workers_dev": true,
+  // Only on reuteras.com, not on workers.dev. A deploy overrides the dashboard.
+  "workers_dev": false,
   "preview_urls": false
 }
