@@ -12,7 +12,7 @@ help:
 	@echo 'make serve       serve blog/ on http://localhost:8000'
 	@echo 'make devserver   rebuild on change and serve'
 	@echo 'make publish     production build plus the Pagefind search index'
-	@echo '                 (what Cloudflare Pages runs)'
+	@echo '                 (what Cloudflare runs)'
 	@echo 'make linkbacks   publish build that also sends pingbacks/webmentions;'
 	@echo '                 run locally only, it keeps what was sent in cache/'
 	@echo 'make clean       remove blog/'

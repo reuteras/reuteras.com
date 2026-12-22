@@ -73,7 +73,7 @@ jobs:
           VALIDATE_MARKDOWN_PRETTIER: false
           VALIDATE_YAML_PRETTIER: false
 
-  # The same build Cloudflare Pages runs, so a dependency update that breaks
+  # The same build Cloudflare runs, so a dependency update that breaks
   # the site fails here before it is merged.
   build:
     name: Build site
@@ -90,7 +90,7 @@ jobs:
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: false
-          # Same uv as the Cloudflare Pages build command (README.md)
+          # Same uv as the Cloudflare build command (README.md)
           version: "0.13.13"
 
       - name: Install dependencies

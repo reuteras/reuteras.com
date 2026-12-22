@@ -3,7 +3,8 @@
 Source of [reuteras.com](https://reuteras.com): a [Pelican](https://getpelican.com)
 site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
 (MIT, see `theme/LICENSE`) kept in `theme/`, and
-[Pagefind](https://pagefind.app) for site search. Hosted on Cloudflare Pages.
+[Pagefind](https://pagefind.app) for site search. Hosted on Cloudflare Workers
+(static files only, no code).
 
 ## Layout
 
@@ -29,11 +30,17 @@ make publish     # production build plus the search index (blog/pagefind/)
 Search only works after `make publish`: the index is built by Pagefind from
 the generated HTML, only from articles and visible pages (`data-pagefind-body`).
 
-## Cloudflare Pages
+## Cloudflare Workers
 
+`wrangler.jsonc` has the Worker's settings. In the dashboard (the Worker →
+Settings → Build):
+
+- Worker name: `reuteras-com`
+- Production branch: `main`, builds for other branches off
 - Build command: `pip install uv==0.13.13 && uv sync --frozen && make publish`
-- Build output directory: `blog`
-- Environment variable: `PYTHON_VERSION=3.13`
+- Deploy command: `npx wrangler@4.173.1 deploy` (the default takes the newest
+  release, however new; bump it by hand, to one at least a week old)
+- Build variable: `PYTHON_VERSION=3.13`
 - `www.reuteras.com` and `web.reuteras.com`: Cloudflare redirect rule to
   `https://reuteras.com` (a `_redirects` file cannot match a host)
 
