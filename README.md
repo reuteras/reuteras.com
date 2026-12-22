@@ -38,8 +38,7 @@ Settings → Build):
 - Worker name: `reuteras-com`
 - Production branch: `main`, builds for other branches off
 - Build command: `pip install uv==0.13.13 && uv sync --frozen && make publish`
-- Deploy command: `npx wrangler@4.173.1 deploy` (the default takes the newest
-  release, however new; bump it by hand, to one at least a week old)
+- Deploy command: `npx wrangler deploy` (the default)
 - Build variable: `PYTHON_VERSION=3.13`
 - `www.reuteras.com` and `web.reuteras.com`: Cloudflare redirect rule to
   `https://reuteras.com` (a `_redirects` file cannot match a host)
