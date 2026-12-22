@@ -1,4 +1,4 @@
-# Cloudflare Pages redirects. www.reuteras.com and web.reuteras.com are
+# Cloudflare redirects. www.reuteras.com and web.reuteras.com are
 # redirected by a Cloudflare redirect rule (this file cannot match a host).
 /blog/* / 301
 # RFC 9116 location; nginx rewrote this path too.

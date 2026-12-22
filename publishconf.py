@@ -1,4 +1,4 @@
-# Production settings: `make publish` (Cloudflare Pages runs the same).
+# Production settings: `make publish` (Cloudflare runs the same).
 # Everything in pelicanconf.py, then the overrides below.
 
 import os

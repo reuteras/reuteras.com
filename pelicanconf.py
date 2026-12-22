@@ -40,7 +40,7 @@ EXTRA_PATH_METADATA = {
     'extras/security.txt': {'path': '.well-known/security.txt'},
     'extras/site.webmanifest': {'path': 'site.webmanifest'},
     'extras/webfinger': {'path': '.well-known/webfinger'},
-    # Cloudflare Pages: response headers and redirects
+    # Cloudflare: response headers and redirects
     'extras/_headers': {'path': '_headers'},
     'extras/_redirects': {'path': '_redirects'},
     'extras/wk-indieweb.txt': {'path': '.well-known/indieweb.txt'},
