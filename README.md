@@ -11,6 +11,12 @@ site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
 - `content/`: articles, pages, images and `extras/` (copied to fixed paths by
   `EXTRA_PATH_METADATA` in `pelicanconf.py`, among them `.well-known/*` and
   Cloudflare's `_headers` and `_redirects`)
+- `content/extras/security.txt` is PGP-signed and served as
+  `/.well-known/security.txt`. It expires 2027-04-01: before then, update
+  `Expires`, sign it again and copy it to
+  [static-sites](https://github.com/reuteras/static-sites). Cloudflare's
+  managed security.txt is off on purpose, because it can't serve a signed
+  file. Ignore the "Security.txt not configured" insight.
 - `theme/`: templates and static files of the theme
 - `pelicanconf.py`: all settings; `publishconf.py`: production overrides
   (feeds, absolute URLs, optional linkbacks)
