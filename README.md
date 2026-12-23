@@ -28,7 +28,7 @@ site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
 `pyproject.toml`).
 
 ```bash
-uv sync --frozen
+uv sync --locked
 make html        # development build in blog/
 make serve       # http://localhost:8000
 make publish     # production build plus the search index (blog/pagefind/)
@@ -45,7 +45,7 @@ Settings → Build):
 - Worker name: `reuteras-com`
 - Production branch: `main`, builds for other branches off
 - Root directory: `/` (`wrangler.jsonc` points to the output in `blog/`)
-- Build command: `uv sync --frozen && make publish` (uv is in the build image,
+- Build command: `uv sync --locked && make publish` (uv is in the build image,
   Python comes from `.python-version`)
 - Deploy command: `npx wrangler deploy` (the default)
 - `www.reuteras.com` and `web.reuteras.com`: Cloudflare redirect rule to

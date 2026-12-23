@@ -1,5 +1,6 @@
 # reuteras.com: Pelican site with the inlined Flex theme (theme/).
-# Dependencies are pinned in uv.lock: `uv sync --frozen`.
+# Dependencies are pinned in uv.lock: `uv sync --locked` (stops if it is out of date).
+# `uv run --frozen` then runs from that environment without syncing again.
 
 PELICAN = uv run --frozen pelican
 INPUTDIR = content
