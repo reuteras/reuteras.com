@@ -4,10 +4,10 @@ version = "0"
 description = "reuteras.com: Pelican site with an inlined Flex theme"
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    "markdown==3.11.4",
-    "pagefind[bin]==1.6.0",
-    "pelican==4.12.0",
-    "pelican-plugin-linkbacks==1.0.6",
+    "markdown>=3.11.4",
+    "pagefind[bin]>=1.6.0",
+    "pelican>=4.12.0",
+    "pelican-plugin-linkbacks>=1.0.6",
 ]
 
 [tool.uv]
@@ -17,4 +17,4 @@ package = false
 exclude-newer = "7 days"
 # Pelican 4.12.0 caps pygments below 2.20.0; 2.20.0 fixes CVE-2026-4539.
 # Remove when a Pelican release allows it.
-override-dependencies = ["pygments==2.21.0"]
+override-dependencies = ["pygments>=2.21.0"]
