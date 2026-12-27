@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>reuteras.com</title>
+  <rect width="512" height="512" fill="#1d9bf0"/>
+  <path d="M112 384 V136 H164 A68 68 0 0 1 164 272 H112" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M288 384 V136 H340 A68 68 0 0 1 340 272 H288 M344 272 L412 384" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
