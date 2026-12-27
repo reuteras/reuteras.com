@@ -1,5 +1,7 @@
 # reuteras.com
 
+<img src="assets/logo.png" alt="reuteras.com icon" width="96">
+
 Source of [reuteras.com](https://reuteras.com): a [Pelican](https://getpelican.com)
 site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
 (MIT, see `theme/LICENSE`) kept in `theme/`, and
