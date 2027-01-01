@@ -25,14 +25,14 @@ site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
   and to `content/extras/pgp-key.txt`:
 
   ```sh
-  KEY=AD76F38C807C6FACAA6199F64CBEAB69E35E1833
-  gpg --armor --export-options export-minimal --export $KEY \
+  FPR=AD76F38C807C6FACAA6199F64CBEAB69E35E1833
+  gpg --armor --export-options export-minimal --export $FPR \
     > content/extras/pgp-key.txt
   gpg --export-options export-minimal \
-    --export-filter 'keep-uid=mbox = peter@reuteras.com' --export $KEY \
+    --export-filter 'keep-uid=mbox = peter@reuteras.com' --export $FPR \
     > content/extras/openpgpkey/hu/jqbz8wys6j5irhca8bp4qm64b9ii5eyi
   gpg --export-options export-minimal \
-    --export-filter 'keep-uid=mbox = security@reuteras.com' --export $KEY \
+    --export-filter 'keep-uid=mbox = security@reuteras.com' --export $FPR \
     > content/extras/openpgpkey/hu/t5s8ztdbon8yzntexy6oz5y48etqsnbb
   ```
 
