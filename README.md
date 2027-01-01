@@ -19,6 +19,23 @@ site with a modified [Flex](https://github.com/alexandrevicenzi/Flex) theme
   [static-sites](https://github.com/reuteras/static-sites). Cloudflare's
   managed security.txt is off on purpose, because it can't serve a signed
   file. Ignore the "Security.txt not configured" insight.
+- `content/extras/openpgpkey/` is the OpenPGP Web Key Directory for
+  `peter@reuteras.com` and `security@reuteras.com`, served under
+  `/.well-known/openpgpkey/`. When the key changes, export it again, both there
+  and to `content/extras/pgp-key.txt`:
+
+  ```sh
+  KEY=AD76F38C807C6FACAA6199F64CBEAB69E35E1833
+  gpg --armor --export-options export-minimal --export $KEY \
+    > content/extras/pgp-key.txt
+  gpg --export-options export-minimal \
+    --export-filter 'keep-uid=mbox = peter@reuteras.com' --export $KEY \
+    > content/extras/openpgpkey/hu/jqbz8wys6j5irhca8bp4qm64b9ii5eyi
+  gpg --export-options export-minimal \
+    --export-filter 'keep-uid=mbox = security@reuteras.com' --export $KEY \
+    > content/extras/openpgpkey/hu/t5s8ztdbon8yzntexy6oz5y48etqsnbb
+  ```
+
 - `theme/`: templates and static files of the theme
 - `pelicanconf.py`: all settings; `publishconf.py`: production overrides
   (feeds, absolute URLs, optional linkbacks)

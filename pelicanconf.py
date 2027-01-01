@@ -33,6 +33,14 @@ EXTRA_PATH_METADATA = {
     'extras/humans.txt': {'path': 'humans.txt'},
     'extras/index.txt': {'path': 'files/index.html'},
     'extras/indieweb.txt': {'path': 'indieweb.txt'},
+    # OpenPGP Web Key Directory: peter@ and security@ (see README.md)
+    'extras/openpgpkey/policy': {'path': '.well-known/openpgpkey/policy'},
+    'extras/openpgpkey/hu/jqbz8wys6j5irhca8bp4qm64b9ii5eyi': {
+        'path': '.well-known/openpgpkey/hu/jqbz8wys6j5irhca8bp4qm64b9ii5eyi',
+    },
+    'extras/openpgpkey/hu/t5s8ztdbon8yzntexy6oz5y48etqsnbb': {
+        'path': '.well-known/openpgpkey/hu/t5s8ztdbon8yzntexy6oz5y48etqsnbb',
+    },
     'extras/overcast.opml': {'path': 'files/overcast.opml'},
     'extras/pgp-key.txt': {'path': 'pgp-key.txt'},
     'extras/pubvendors.json': {'path': '.well-known/pubvendors.json'},
