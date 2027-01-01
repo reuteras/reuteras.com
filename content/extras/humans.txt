@@ -12,7 +12,7 @@
 
 /* SITE */
   IDE: Vim
-  Hosting: Digital ocean + Pelican
+  Hosting: Cloudflare + Pelican
 
 /* Approach */
-IndieWeb and no ads and hopefully interesting content
+  IndieWeb and no ads and hopefully interesting content

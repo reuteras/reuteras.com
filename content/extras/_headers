@@ -21,6 +21,9 @@
 /images/*
   Cache-Control: public, max-age=691200
 
+# Cloudflare sends text/plain without a charset, so browsers guess wrong.
+/*.txt
+  Content-Type: text/plain; charset=utf-8
 /.well-known/webfinger
   Content-Type: application/jrd+json
 /.well-known/dnt
