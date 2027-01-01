@@ -3,7 +3,7 @@
 /* TEAM */
   Creator: Peter Reuterås
   Site: reuteras.com
-  Mastodon: @peter_reuteras@infosec.exchange
+  Mastodon: @reuteras_peter@infosec.exchange
   From: Täby, Sweden
   Powered By: Coffee
 

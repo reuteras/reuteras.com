@@ -117,7 +117,7 @@ SOCIAL = (
     ("rss", "/feeds/all.atom.xml"),
 )
 
-#MASTODON = "@peter_reuteras@infosec.exchange"
+#MASTODON = "@reuteras_peter@infosec.exchange"
 
 MENUITEMS = (
     ("Archives", "/archives.html"),

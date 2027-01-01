@@ -2,20 +2,20 @@
     "subject":"acct:peter@reuteras.com",
     "aliases":
     [
-        "https://infosec.exchange/@peter_reuteras",
-        "https://infosec.exchange/users/peter_reuteras"
+        "https://infosec.exchange/@reuteras_peter",
+        "https://infosec.exchange/ap/users/117830665854676746"
     ],
     "links":
     [
         {
             "rel":"http://webfinger.net/rel/profile-page",
             "type":"text/html",
-            "href":"https://infosec.exchange/@peter_reuteras"
+            "href":"https://infosec.exchange/@reuteras_peter"
         },
         {
             "rel":"self",
             "type":"application/activity+json",
-            "href":"https://infosec.exchange/users/peter_reuteras"
+            "href":"https://infosec.exchange/ap/users/117830665854676746"
         },
         {
             "rel":"http://ostatus.org/schema/1.0/subscribe",
