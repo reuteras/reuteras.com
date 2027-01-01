@@ -114,10 +114,11 @@ COPYRIGHT_NAME = 'Peter Reuterås'
 # Social widget
 SOCIAL = (
     ("github", "https://github.com/reuteras"),
+    ("mastodon", "https://infosec.exchange/@reuteras_peter"),
     ("rss", "/feeds/all.atom.xml"),
 )
 
-#MASTODON = "@reuteras_peter@infosec.exchange"
+MASTODON = "@reuteras_peter@infosec.exchange"
 
 MENUITEMS = (
     ("Archives", "/archives.html"),
