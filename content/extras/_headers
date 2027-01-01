@@ -26,5 +26,9 @@
   Content-Type: text/plain; charset=utf-8
 /.well-known/webfinger
   Content-Type: application/jrd+json
+# OpenPGP Web Key Directory; web mail clients fetch the key cross-origin.
+/.well-known/openpgpkey/*
+  Content-Type: application/octet-stream
+  Access-Control-Allow-Origin: *
 /.well-known/dnt
   Content-Type: text/plain; charset=utf-8
